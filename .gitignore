@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# The reference sticker is a third-party product photo — not redistributed here.
+# Point trace.py at your own copy via PORTRAIT_SRC to re-trace.
+assets/reference.*
